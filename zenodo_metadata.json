@@ -1,0 +1,46 @@
+{
+    "metadata": {
+        "title": "Discrete Geometric Analysis of Semantic Embedding Spaces: A Cross-Validated Graph-Based Framework",
+        "upload_type": "publication",
+        "publication_type": "workingpaper",
+        "publication_date": "2025-11-29",
+        "creators": [
+            {
+                "name": "Sandez, Ariel",
+                "orcid": "0009-0004-7623-6287",
+                "affiliation": "Independent Researcher"
+            }
+        ],
+        "description": "<p><strong>Abstract</strong></p><p>We present a discrete geometry framework for analyzing the structure of semantic embedding spaces through graph-based methods. Rather than treating embeddings as isolated points in continuous space, we construct k-nearest neighbor graphs and apply discrete differential geometry to reveal meaningful semantic structure.</p><p><strong>Key Contribution</strong></p><p>Our key contribution is demonstrating that geometric properties of semantic graphs are <strong>embedding-invariant</strong>: similarity metrics show <strong>0.927 correlation</strong> (95% CI: [0.915, 0.937], p &lt; 0.001) across four different embedding models (BGE, MPNet, E5, MiniLM), proving these properties reflect semantic structure rather than algorithmic artifacts.</p><p><strong>Key Results</strong></p><ul><li>Cross-embedding correlation: 0.927 (95% CI: [0.915, 0.937])</li><li>Path coherence improvement: +6.3% vs random walks (Cohen's d = 0.84)</li><li>Community alignment: NMI = 0.554</li><li>Intrinsic dimensionality: 37.4 ± 1.0 dimensions from 1024D embeddings</li></ul><p><strong>Null Model Validation</strong></p><p>Through rigorous null model testing with three independent families:</p><ul><li>Random Embeddings: Z = 17.44, p &lt; 0.001</li><li>Label Shuffle: Z = 145.34, p &lt; 0.001</li><li>Graph Rewiring: Z = 152.38, p &lt; 0.001</li></ul><p><strong>Repository</strong></p><p>Code and data available at: <a href='https://github.com/asandez1/semantic-discrete-geometry'>https://github.com/asandez1/semantic-discrete-geometry</a></p>",
+        "access_right": "open",
+        "license": "MIT",
+        "keywords": [
+            "semantic embeddings",
+            "graph analysis",
+            "discrete geometry",
+            "cross-embedding validation",
+            "graph Laplacian",
+            "geodesic paths",
+            "natural language processing",
+            "machine learning",
+            "embedding evaluation",
+            "NLP"
+        ],
+        "related_identifiers": [
+            {
+                "identifier": "https://github.com/asandez1/semantic-discrete-geometry",
+                "relation": "isSupplementTo",
+                "scheme": "url"
+            }
+        ],
+        "subjects": [
+            {
+                "term": "Natural Language Processing",
+                "scheme": "url",
+                "identifier": "https://id.loc.gov/authorities/subjects/sh88002671"
+            }
+        ],
+        "language": "eng",
+        "notes": "This work presents a novel cross-embedding validation framework demonstrating that semantic geometric properties are model-invariant. Target venue: ACL 2026."
+    }
+}

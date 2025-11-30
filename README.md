@@ -60,7 +60,7 @@ Through rigorous null model testing with three independent families (random embe
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/semantic-discrete-geometry.git
+git clone https://github.com/asandez1/semantic-discrete-geometry.git
 cd semantic-discrete-geometry
 
 # Create virtual environment

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Discrete Geometric Analysis of Semantic Embedding Spaces: A Cross-Validated Graph-Based Framework"
+version: 1.0.0
+date-released: 2025-11-29
+url: "https://github.com/asandez1/semantic-discrete-geometry"
+repository-code: "https://github.com/asandez1/semantic-discrete-geometry"
+license: MIT
+authors:
+  - family-names: Sandez
+    given-names: Ariel
+    orcid: "https://orcid.org/0009-0004-7623-6287"
+keywords:
+  - semantic embeddings
+  - graph analysis
+  - discrete geometry
+  - cross-embedding validation
+  - graph Laplacian
+  - geodesic paths
+  - natural language processing
+abstract: >-
+  A discrete geometry framework for analyzing the structure of semantic
+  embedding spaces through graph-based methods. Demonstrates that geometric
+  properties of semantic graphs are embedding-invariant with 0.927 correlation
+  across four different embedding models, proving these properties reflect
+  semantic structure rather than algorithmic artifacts.

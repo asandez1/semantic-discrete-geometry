@@ -1,5 +1,11 @@
 # Discrete Geometric Analysis of Semantic Embedding Spaces: A Cross-Validated Graph-Based Framework
 
+**Ariel Sandez**<br>
+AI/ML Independent Researcher<br>
+Argentina<br>
+ORCID: [0009-0004-7623-6287](https://orcid.org/0009-0004-7623-6287)<br>
+LinkedIn: [linkedin.com/in/sandez](https://www.linkedin.com/in/sandez/)
+
 ## Abstract
 
 We present a discrete geometry framework for analyzing the structure of semantic embedding spaces through graph-based methods. Rather than treating embeddings as isolated points in continuous space, we construct k-nearest neighbor graphs and apply discrete differential geometry to reveal meaningful semantic structure. Our key contribution is demonstrating that geometric properties of semantic graphs are **embedding-invariant**: similarity metrics show 0.927 correlation (95% CI: [0.915, 0.937], p < 0.001) across four different embedding models (BGE, MPNet, E5, MiniLM), proving these properties reflect semantic structure rather than algorithmic artifacts. Through rigorous null model testing with three independent families (random embeddings, label shuffling, and degree-preserving rewiring), we confirm this correlation is not due to chance (all p < 0.001). We validate our approach through four independent tests: (1) geodesic paths show +6.3% higher semantic coherence than random walks (95% CI: [5.1%, 7.5%], Cohen's d = 0.84); (2) detected communities achieve NMI = 0.554 alignment with ground truth categories; (3) graph Laplacian spectra reveal consistent intrinsic dimensionality (37.4 ± 1.0 dimensions); and (4) semantic hubs identified through betweenness centrality correspond to bridging concepts. By explicitly addressing the **discovery versus recovery problem**—distinguishing whether we find genuine structure or merely retrieve encoded training patterns—we establish that discrete geometric analysis reveals invariant semantic properties. Our framework provides principled tools for semantic space analysis with applications to knowledge organization, concept navigation, and embedding evaluation.
@@ -497,10 +503,10 @@ All models accessed via HuggingFace Transformers:
 - **Multiple comparisons**: Bonferroni and FDR (Benjamini-Hochberg) corrections
 
 ### Computational Resources
-- CPU: AMD Ryzen 9 5950X
-- GPU: NVIDIA RTX 3090 (24GB)
-- RAM: 64GB
+- CPU: AMD Ryzen 9 9950x3d
+- GPU: NVIDIA RTX 5090 (32GB)
+- RAM: 192GB
 - Processing time: ~0.3s per concept pair
 
 ### Code Availability
-Implementation available at: [repository URL to be added]
+Implementation available at: [https://github.com/asandez1/semantic-discrete-geometry](https://github.com/asandez1/semantic-discrete-geometry)

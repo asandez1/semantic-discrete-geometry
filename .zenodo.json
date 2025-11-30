@@ -1,0 +1,38 @@
+{
+    "title": "Discrete Geometric Analysis of Semantic Embedding Spaces: A Cross-Validated Graph-Based Framework",
+    "description": "We present a discrete geometry framework for analyzing the structure of semantic embedding spaces through graph-based methods. Our key contribution is demonstrating that geometric properties of semantic graphs are embedding-invariant: similarity metrics show 0.927 correlation (95% CI: [0.915, 0.937], p < 0.001) across four different embedding models (BGE, MPNet, E5, MiniLM), proving these properties reflect semantic structure rather than algorithmic artifacts. Through rigorous null model testing with three independent families (random embeddings, label shuffling, and degree-preserving rewiring), we confirm this correlation is not due to chance (all p < 0.001).",
+    "creators": [
+        {
+            "name": "Sandez, Ariel",
+            "orcid": "0009-0004-7623-6287",
+            "affiliation": "Independent Researcher"
+        }
+    ],
+    "keywords": [
+        "semantic embeddings",
+        "graph analysis",
+        "discrete geometry",
+        "cross-embedding validation",
+        "graph Laplacian",
+        "geodesic paths",
+        "natural language processing",
+        "machine learning",
+        "embedding evaluation"
+    ],
+    "license": "MIT",
+    "upload_type": "software",
+    "publication_date": "2025-11-29",
+    "access_right": "open",
+    "related_identifiers": [
+        {
+            "identifier": "https://github.com/asandez1/semantic-discrete-geometry",
+            "relation": "isSupplementTo",
+            "scheme": "url"
+        }
+    ],
+    "communities": [
+        {"identifier": "zenodo"},
+        {"identifier": "nlp"}
+    ],
+    "notes": "This repository contains the implementation and experimental results for the paper 'Discrete Geometric Analysis of Semantic Embedding Spaces'. Key findings include: (1) 0.927 cross-embedding correlation proving embedding invariance, (2) +6.3% path coherence improvement over baselines, (3) NMI=0.554 community alignment, (4) 37.4 intrinsic dimensions from 1024D embeddings."
+}
